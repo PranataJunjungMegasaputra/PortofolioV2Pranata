@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranata — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Momo+Trust+Sans:wght@400;500;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="top-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <nav>
+        <a href="#about" data-section="about" class="active">About</a>
+        <a href="#skills" data-section="skills">Skills</a>
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </nav>
+      <a class="brand-badge" href="#home" aria-label="Back to home">
+        <span aria-hidden="true">✦</span> PERSONAL PORTFOLIO
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 / HERO -->
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="section-tab"><i></i> 01 / INTRODUCTION</div>
+          <h1 class="hero-display" aria-label="PortoFolio">
+            <span class="display-line">
+              <span class="script">P</span><span class="sans">orto</span>
+              <span class="hero-orbit" aria-hidden="true">
+                <i></i><b></b><span>✦</span>
+              </span>
+            </span>
+            <span class="display-line holo-wrap" data-tilt="8">
+              <span class="holo-shadow" aria-hidden="true"></span>
+              <span class="holo"><span class="script">F</span><span class="sans">olio</span></span>
+            </span>
+            <span class="display-spark" aria-hidden="true">✦</span>
+          </h1>
+          <div class="hello">
+            <h2>Hi, I’m Pranata.</h2>
+            <p>I’m an Informatics Engineering student at PENS.<br>Explore my skills and projects.</p>
+          </div>
+          <div class="campus">
+            <span>PENS’26 / TEKNIK INFORMATIKA</span>
+            <div class="campus-bars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" data-delay="1" id="profileCard">
+          <div class="profile-backdrop">
+            <div class="profile-grid" aria-hidden="true"></div>
+            <span class="profile-spark spark-a" aria-hidden="true">✦</span>
+            <span class="profile-spark spark-b" aria-hidden="true">✦</span>
+            <div class="profile-label">PROFILE_01</div>
+          </div>
+          <div class="portrait-wrap">
+            <img class="portrait" src="assets/portrait.png" alt="Pranata Junjung Megasaputra">
+          </div>
+          <div class="nameplate">
+            <strong>Pranata Junjung Megasaputra</strong>
+            <span>Teknik Informatika - PENS’26</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 / ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-heading reveal">
+          <div class="section-tab"><i></i> 01 / About Me</div>
+          <h2 class="section-display" aria-label="About me">
+            <span class="display-line">
+              <span class="script">A</span><span class="sans">bout</span>
+              <span class="about-spark" aria-hidden="true">✦</span>
+            </span>
+            <span class="display-line holo-wrap small-holo" data-tilt="8">
+              <span class="holo-shadow" aria-hidden="true"></span>
+              <span class="holo"><span class="script">m</span><span class="sans">e</span></span>
+            </span>
+          </h2>
+        </div>
+
+        <article class="about-card reveal" data-delay="1">
+          <p>
+            I am an undergraduate student at the <strong>Electronic Engineering Polytechnic Institute of Surabaya (PENS)</strong> with a strong passion for <strong>technology</strong> and <strong>continuous learning</strong>. I possess a solid work ethic that enables me to effectively balance my academic studies, professional work, and the pursuit of relevant certifications. Eager to stay ahead in the rapidly evolving tech landscape, I am constantly seeking opportunities to expand my technical expertise and contribute meaningfully to innovative projects.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 / SKILLS -->
+    <section class="section skills-screen" id="skills">
+      <div class="container">
+        <div class="skills-head reveal">
+          <div class="section-tab"><i></i> 02 / SKILLS</div>
+          <h2 class="section-display center-display">
+            <span class="script">S</span><span class="sans">kills</span>
+          </h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>DESIGN TOOLS</h3>
+            <div class="skill-row" data-level="83">
+              <div class="tool-badge ai" aria-hidden="true">Ai</div>
+              <div class="skill-meta">
+                <div class="skill-label"><strong>Adobe Illustrator</strong><span>83%</span></div>
+                <div class="bar"><span class="fill-orange"></span></div>
+              </div>
+            </div>
+            <div class="skill-row" data-level="77">
+              <img class="tool-badge" src="assets/photoshop.png" alt="Adobe Photoshop icon">
+              <div class="skill-meta">
+                <div class="skill-label"><strong>Adobe Photoshop</strong><span>77%</span></div>
+                <div class="bar"><span class="fill-blue"></span></div>
+              </div>
+            </div>
+            <div class="skill-row" data-level="64">
+              <img class="tool-badge" src="assets/figma.png" alt="Figma icon">
+              <div class="skill-meta">
+                <div class="skill-label"><strong>Figma</strong><span>64%</span></div>
+                <div class="bar"><span class="fill-coral"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="1">
+            <h3>WEB DEVELOPMENT</h3>
+            <div class="skill-row" data-level="64">
+              <img class="tool-badge" src="assets/html.png" alt="HTML icon">
+              <div class="skill-meta">
+                <div class="skill-label"><strong>HTML</strong><span>64%</span></div>
+                <div class="bar"><span class="fill-orange"></span></div>
+              </div>
+            </div>
+            <div class="skill-row" data-level="54">
+              <img class="tool-badge" src="assets/css.png" alt="CSS icon">
+              <div class="skill-meta">
+                <div class="skill-label"><strong>CSS</strong><span>54%</span></div>
+                <div class="bar"><span class="fill-cyan"></span></div>
+              </div>
+            </div>
+            <div class="skill-row" data-level="45">
+              <img class="tool-badge" src="assets/bootstrap.png" alt="Bootstrap icon">
+              <div class="skill-meta">
+                <div class="skill-label"><strong>Bootstrap</strong><span>45%</span></div>
+                <div class="bar"><span class="fill-violet"></span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / SMART PARKING IOT -->
+    <section class="section parking" id="projects">
+      <div class="container parking-grid">
+        <div class="parking-copy reveal">
+          <div class="section-tab"><i></i> 03 / PROJECTS</div>
+          <h2>smart parking<br><span>IoT</span></h2>
+          <p>Parking management interface designed for both mobile and desktop.</p>
+          <div class="project-rule"></div>
+          <small>USER ROLE</small>
+          <strong>Administrator and User</strong>
+        </div>
+
+        <article class="parking-panel reveal" data-delay="1" id="parkingPanel">
+          <header>
+            <strong>PROJECT PREVIEW</strong>
+            <span>MOBILE / DESKTOP</span>
+          </header>
+          <div class="device-stage" id="deviceStage">
+            <img class="device-desktop" data-depth="14" src="assets/parking-dashboard.png" alt="Smart parking desktop dashboard">
+            <img class="device-login" data-depth="8" src="assets/parking-login.png" alt="Smart parking login screen">
+            <img class="device-mobile" data-depth="22" src="assets/parking-mobile.png" alt="Smart parking mobile interface">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 / APPAREL -->
+    <section class="section project-screen" id="apparel">
+      <div class="container">
+        <div class="project-heading reveal">
+          <div class="section-tab"><i></i> 03 / PROJECTS</div>
+          <h2>Apparel Design</h2>
+          <p>T-shirt, vest and jersey artwork, presented without the original backgrounds.</p>
+        </div>
+
+        <div class="apparel-grid">
+          <article class="project-card interactive-card reveal" tabindex="0" data-preview="assets/apparel-leons.png">
+            <div class="project-image cover"><img src="assets/apparel-leons.png" alt="Leons Garage apparel"></div>
+            <div class="card-caption"><small>01 / T-SHIRT</small><strong>Leons Garage</strong></div>
+          </article>
+          <article class="project-card interactive-card reveal" tabindex="0" data-delay="1" data-preview="assets/apparel-rompi.png">
+            <div class="project-image cover"><img src="assets/apparel-rompi.png" alt="Rompi Jurnalix apparel"></div>
+            <div class="card-caption"><small>02 / FRONT &amp; BACK</small><strong>Rompi Jurnalix</strong></div>
+          </article>
+          <article class="project-card interactive-card reveal" tabindex="0" data-delay="2" data-preview="assets/apparel-badminton.png">
+            <div class="project-image"><img src="assets/apparel-badminton.png" alt="Bulu Tangkis Songo apparel"></div>
+            <div class="card-caption"><small>03 / FRONT &amp; BACK</small><strong>Bulu Tangkis Songo</strong></div>
+          </article>
+        </div>
+
+        <div class="section-meta"><span>SELECTED WORK / 01</span><span>03 LOOKS</span></div>
+      </div>
+    </section>
+
+    <!-- 03 / SOCIAL MEDIA -->
+    <section class="section project-screen" id="social">
+      <div class="container">
+        <div class="project-heading reveal">
+          <div class="section-tab"><i></i> 03 / PROJECTS</div>
+          <h2>Social Media Design</h2>
+          <p>Feed layouts and editorial graphics for personal and Jurnalix content.</p>
+        </div>
+
+        <div class="social-grid">
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-feed4.png">
+            <img src="assets/social-feed4.png" alt="Feed 4 layout">
+            <div><small>PERSONAL</small><strong>Feed 4</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-feed5.png">
+            <img src="assets/social-feed5.png" alt="Feed 5 layout">
+            <div><small>PERSONAL</small><strong>Feed 5</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-jurnalix.png">
+            <img src="assets/social-jurnalix.png" alt="Aku Jurnalix post">
+            <div><small>EDITORIAL</small><strong>Aku Jurnalix</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-phkri.png">
+            <img src="assets/social-phkri.png" alt="PHKRI 2025 coverage">
+            <div><small>COVERAGE</small><strong>PHKRI 2025</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-sertijab.png">
+            <img src="assets/social-sertijab.png" alt="Sertijab OSIS MPK news">
+            <div><small>NEWS</small><strong>Sertijab OSIS MPK</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-open.png">
+            <img src="assets/social-open.png" alt="Open Recruitment poster">
+            <div><small>RECRUITMENT</small><strong>Open Recruitment</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-font.png">
+            <img src="assets/social-font.png" alt="Inspirasi Font editorial">
+            <div><small>EDITORIAL</small><strong>Inspirasi Font</strong></div>
+          </article>
+          <article class="social-card interactive-card reveal" tabindex="0" data-preview="assets/social-djfm.png">
+            <img src="assets/social-djfm.png" alt="Jurnalix Goes to DJFM">
+            <div><small>COVERAGE</small><strong>Jurnalix Goes to DJFM</strong></div>
+          </article>
+        </div>
+
+        <div class="section-meta"><span>SELECTED WORK / 02</span><span>08 POSTS</span></div>
+      </div>
+    </section>
+
+    <!-- 03 / FILM POSTERS -->
+    <section class="section project-screen" id="films">
+      <div class="container">
+        <div class="project-heading reveal">
+          <div class="section-tab"><i></i> 03 / PROJECTS</div>
+          <h2>Film Posters</h2>
+          <p>Title artwork for Aeternav and two Jurnalix short films.</p>
+        </div>
+
+        <div class="film-grid">
+          <article class="project-card interactive-card film-card reveal" tabindex="0" data-preview="assets/film-aeternav.png">
+            <div class="project-image cover dark"><img src="assets/film-aeternav.png" alt="Aeternav film poster"></div>
+            <div class="card-caption"><small>01 / SHORT MOVIE</small><strong>Aeternav</strong></div>
+          </article>
+          <article class="project-card interactive-card film-card reveal" tabindex="0" data-delay="1" data-preview="assets/film-gurih.png">
+            <div class="project-image cover dark"><img src="assets/film-gurih.png" alt="Gurih film poster"></div>
+            <div class="card-caption"><small>02 / SMA AWARDS 2024</small><strong>Gurih</strong></div>
+          </article>
+          <article class="project-card interactive-card film-card reveal" tabindex="0" data-delay="2" data-preview="assets/film-interprestasi.png">
+            <div class="project-image cover dark"><img src="assets/film-interprestasi.png" alt="Interprestasi film poster"></div>
+            <div class="card-caption"><small>03 / SMA AWARDS 2025</small><strong>Interprestasi</strong></div>
+          </article>
+        </div>
+
+        <div class="section-meta"><span>SELECTED WORK / 03</span><span>03 TITLES</span></div>
+      </div>
+    </section>
+
+    <!-- 03 / AUTOMOTIVE -->
+    <section class="section project-screen" id="automotive">
+      <div class="container">
+        <div class="project-heading reveal">
+          <div class="section-tab"><i></i> 03 / PROJECTS</div>
+          <h2>Automotive Illustration</h2>
+          <p>A graphic study of the Toyota GR Supra Mk 5.</p>
+        </div>
+
+        <article class="auto-card interactive-card reveal" tabindex="0" data-preview="assets/supra.png">
+          <div class="auto-image">
+            <img src="assets/supra.png" alt="Toyota Supra Mk 5 illustration">
+          </div>
+          <div class="auto-copy">
+            <small>01 / VEHICLE STUDY</small>
+            <h3>Toyota Supra Mk 5</h3>
+            <p>Automotive poster study exploring form, contrast, and typographic framing.</p>
+          </div>
+        </article>
+
+        <div class="section-meta"><span>SELECTED WORK / 04</span><span>01 ILLUSTRATION</span></div>
+      </div>
+    </section>
+
+    <!-- 04 / CONTACT -->
+    <section class="section contact-screen" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <div class="section-tab"><i></i> 04 / CONTACT</div>
+          <h2>Contact</h2>
+          <p>Find my work, follow recent experiments, or connect with me online.</p>
+        </div>
+
+        <div class="profile-links reveal" data-delay="1">
+          <header><strong>ONLINE PROFILES</strong><span>03 ACCOUNTS</span></header>
+
+          <a href="https://instagram.com/pranyooo" target="_blank" rel="noreferrer">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <div><small>Instagram</small><strong>@pranyooo</strong></div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </span>
+            <div><small>LinkedIn</small><strong>Pranata Junjung Megasaputra</strong></div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/PranataJunjungMegasaputra" target="_blank" rel="noreferrer">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+            </span>
+            <div><small>GitHub</small><strong>PranataJunjungMegasaputra</strong></div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">Pranata<span>.</span></a>
+        <p>Informatics Engineering student at PENS Surabaya. Focused on visual design, graphic illustration, and clean web interfaces.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Selected Work</h3>
+        <a href="#projects">Smart Parking IoT</a>
+        <a href="#apparel">Apparel Design</a>
+        <a href="#social">Social Media Design</a>
+        <a href="#films">Film Posters</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a class="footer-social" href="https://instagram.com/pranyooo" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          Instagram
+        </a>
+        <a class="footer-social" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          LinkedIn
+        </a>
+        <a class="footer-social" href="https://github.com/PranataJunjungMegasaputra" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Pranata Junjung Megasaputra.</span>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Project preview">
+    <button type="button" aria-label="Close preview">×</button>
+    <img src="" alt="Expanded project preview">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
