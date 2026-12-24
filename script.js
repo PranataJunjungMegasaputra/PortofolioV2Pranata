@@ -80,14 +80,12 @@ if (canHover && !prefersReduced) {
       const x = (event.clientX - rect.left) / rect.width - 0.5;
       const y = (event.clientY - rect.top) / rect.height - 0.5;
 
-      profileCard.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg)`;
       if (sparkA) sparkA.style.transform = `translate(${x * -14}px, ${y * -14}px) rotate(${x * 28}deg)`;
       if (sparkB) sparkB.style.transform = `translate(${x * 12}px, ${y * 12}px) rotate(${-x * 28}deg)`;
-      if (portrait) portrait.style.transform = `translateZ(24px) translate(${x * 8}px, ${y * 4}px)`;
+      if (portrait) portrait.style.transform = `translateX(-50%) translateZ(24px) translate(${x * 4}px, ${y * 3}px)`;
     });
 
     profileCard.addEventListener('pointerleave', () => {
-      profileCard.style.transform = '';
       if (sparkA) sparkA.style.transform = '';
       if (sparkB) sparkB.style.transform = '';
       if (portrait) portrait.style.transform = '';

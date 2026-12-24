@@ -452,24 +452,24 @@ a {
 .portrait-wrap {
   position: absolute;
   z-index: 3;
-  inset: -290px 0 0;
-  overflow: clip;
+  inset: -260px 0 0;
+  overflow: hidden;
   pointer-events: none;
 }
 
 .portrait {
   position: absolute;
-  top: 20px;
-  left: calc(50% - 44px);
-  width: 210%;
+  top: 28px;
+  left: calc(50% - 18px);
+  width: min(210%, 850px);
   max-width: none;
   max-height: none;
   height: auto;
-  margin-left: -105%;
+  margin: 0;
   object-fit: contain;
   object-position: bottom center;
   filter: saturate(0.92) contrast(1.04);
-  transform: translateZ(24px);
+  transform: translateX(-50%) translateZ(24px);
   transition: transform 0.3s ease-out;
 }
 
@@ -1389,13 +1389,8 @@ a {
     min-height: 360px;
   }
 
-  .portrait-wrap {
-    top: -215px;
-  }
-
   .portrait {
-    top: 15px;
-    left: calc(50% - 24px);
+    top: 28px;
   }
 
   .about-card {
