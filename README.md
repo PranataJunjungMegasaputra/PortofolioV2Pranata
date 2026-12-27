@@ -26,4 +26,3 @@ Berdasarkan aset proyek di dalam repository ini, portofolio mencakup beberapa ka
 
 ## Kontak & Tautan
 - **GitHub:** [@PranataJunjungMegasaputra](https://github.com)
-- **Live Demo:** *(Tambahkan tautan GitHub Pages / Vercel Anda di sini jika sudah di-deploy)*
